@@ -210,3 +210,4 @@
 {"t":"2026-12-19T00:18:17Z","unit":{"cheapest":1,"median":655.5,"listings":19,"stock":177923},"stack":{"cheapest":2500,"median":4499.5,"listings":81,"stock":81},"equip":{"cheapest":1,"median":655.5,"listings":19,"stock":177923}}
 {"t":"2026-12-19T05:37:37Z","unit":{"cheapest":1,"median":200,"listings":24,"stock":227918},"stack":{"cheapest":2500,"median":4499.5,"listings":79,"stock":79},"equip":{"cheapest":1,"median":200,"listings":24,"stock":227918}}
 {"t":"2026-12-19T11:40:48Z","unit":{"cheapest":1,"median":655.5,"listings":24,"stock":227918},"stack":{"cheapest":4000,"median":4999,"listings":70,"stock":70},"equip":{"cheapest":1,"median":655.5,"listings":24,"stock":227918}}
+{"t":"2026-12-19T16:43:07Z","unit":{"cheapest":1,"median":655.5,"listings":25,"stock":237917},"stack":{"cheapest":1888,"median":4000,"listings":76,"stock":76},"equip":{"cheapest":1,"median":655.5,"listings":25,"stock":237917}}
